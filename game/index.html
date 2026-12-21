@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lighthouse Keeper's Last Shift — an escape room</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #07131a; }
+  body { display: grid; place-items: center; font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+    border-radius: 10px; box-shadow: 0 18px 60px rgba(0,0,0,.65);
+    background: #0b1a21; touch-action: manipulation;
+  }
+  p {
+    color: #8fb2be; text-align: center; margin: 10px 16px 14px;
+    font-size: 14.5px; line-height: 1.5;
+  }
+  p b { color: #f3d489; font-weight: 700; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Escape room game: a lighthouse lamp room in a storm"></canvas>
+  <p><b>Click</b> things to examine or take them · click an <b>inventory item</b>, then click where to use it ·
+     keypad accepts <b>0–9 + Enter</b> · <b>Esc</b> steps back · <b>H</b> for a hint (hints also appear if you stall) ·
+     light the lamp and escape before dawn.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
